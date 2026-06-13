@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding : 0;
+
+}
+body{
+     background-color: rgb(127, 127, 167);
+   text-align: center;
+  justify-content: center;
+     
+}
+
+#btn{
+    height: 18VMIN;
+    width: 18vmin;
+      border-radius: 20px;
+      background-color: rgb(187, 179, 206); 
+     box-shadow: 0 0 2rem rgba(91, 86, 92, 0.15); 
+     justify-content: center; 
+     font-size: 70px;
+    color: rgb(124, 37, 37);
+    font-size: 8vmin;
+    font-weight: bold;
+
+}
+#reset{
+    
+     background-color: transparent  ;
+     border-radius: 20px;
+     width: 15vmin;
+     height: 8vmin;
+    }
+h1{
+    font-size: 10vmin;
+    height: 14vmin;
+}
+.container{
+  
+    align-items: center;
+    justify-items: center;
+    
+}
+.box{
+    height: 60vmin;
+    width: 60vmin;
+   
+    display: flex;
+    flex-wrap: wrap;
+  
+ gap: 1.5vmin;
+
+    
+}
+.msg{
+    font-size: 10vmin;
+}
+.msg-container{
+     color: rgb(199, 190, 207);
+     font-size: 50px;
+     height: 30vmin;
+     margin-top: 20vmin ;
+
+}
+.hide{
+     display: none;
+}
